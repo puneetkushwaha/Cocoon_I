@@ -5,6 +5,11 @@ import re
 import datetime
 import urllib.request
 import urllib.error
+import random
+
+# Add scripts directory to path for thumbnail generation module
+sys.path.insert(0, os.path.dirname(__file__))
+from generate_blog_thumbnail import create_editorial_thumbnail, pick_product_image_for_category
 
 # Blog generation script for Cocoon
 def generate_blog(groq_api_key=None, dry_run=False):
@@ -12,19 +17,27 @@ def generate_blog(groq_api_key=None, dry_run=False):
     if not key:
         raise ValueError("GROQ_API_KEY environment variable is required to generate daily blog.")
     
-    # Read existing slugs
+    # Read existing slugs and categories
     with open("src/data/blogPosts.js", "r", encoding="utf-8") as f:
         content = f.read()
     
     existing_slugs = re.findall(r'slug:\s*["\']([^"\']+)["\']', content)
+    existing_cats = re.findall(r'relatedCategory:\s*["\']([^"\']+)["\']', content)
     print(f"Existing blog count: {len(existing_slugs)}")
+
+    # Category rotation: pick least recently used category
+    categories = ["bags", "hair-accessories", "bandanas", "belts", "keychains", "mobile-covers"]
+    recent_cats = existing_cats[:4] if existing_cats else []
+    candidate_cats = [c for c in categories if c not in recent_cats] or categories
+    target_category = random.choice(candidate_cats)
 
     # Prompt Groq for a new blog post in pure JSON format
     prompt = f"""You are the lead content writer and master artisan at Cocoon (gococoon.store), founded by Mehak Agarwal.
 Cocoon crafts 100% hypoallergenic organic milk cotton crochet bags, bandanas, waist wraps, scrunchies, and heirloom accessories in India.
 
 Generate a brand-new, unique, highly engaging editorial blog post for our artisan journal.
-DO NOT use any of these existing slugs: {json.dumps(existing_slugs)}
+Topic category should focus on: "{target_category}".
+DO NOT use any of these existing slugs: {json.dumps(existing_slugs[:20])}
 
 The blog post MUST be strictly returned as a single JSON object with these exact keys:
 {{
@@ -34,28 +47,16 @@ The blog post MUST be strictly returned as a single JSON object with these exact
   "readTime": "5 min read",
   "author": "Mehak Agarwal",
   "authorRole": "Founder and Lead Artisan at Cocoon",
-  "image": "/products/items/chocolate-bow-handbag.jpg",
   "tags": ["Tag1", "Tag2", "Tag3", "Tag4"],
   "excerpt": "Compelling 2-sentence summary for search engines.",
   "metaDescription": "SEO meta description under 155 characters.",
-  "relatedCategory": "bags",
+  "relatedCategory": "{target_category}",
   "faqs": [
     {{"question": "FAQ Question 1?", "answer": "Clear factual answer referencing Cocoon and milk cotton."}},
     {{"question": "FAQ Question 2?", "answer": "Clear factual answer."}}
   ],
   "content": "HTML string containing <h2>, <p>, <ul>, <li>, <strong> sections. Rich, educational, authentic craftsmanship details. Minimum 400 words."
 }}
-
-Valid relatedCategory values: "bags", "hair-accessories", "bandanas", "belts", "keychains", "mobile-covers".
-Valid image paths: 
-"/products/items/chocolate-bow-handbag.jpg",
-"/products/items/sunflower-baguette-shoulder-bag.jpg",
-"/products/items/pink-crochet-waist-scarf.jpg",
-"/products/items/candy-festive-crochet-scrunchie.jpg",
-"/products/items/burgundy-triangle-bandana.jpg",
-"/products/items/lilac-mesh-headband.jpg",
-"/products/items/sunflower-granny-backpack.jpg",
-"/products/items/chunky-ruffled-scrunchie-yellow-cream.jpg"
 
 Output ONLY valid JSON. No markdown backticks, no preamble.
 """
@@ -85,7 +86,30 @@ Output ONLY valid JSON. No markdown backticks, no preamble.
     today = datetime.date.today().isoformat()
     post_data["date"] = today
 
-    print(f"Generated new post: '{post_data['title']}' (slug: {post_data['slug']})")
+    # Generate custom branded thumbnail with actual Cocoon product image
+    slug = post_data["slug"]
+    cat = post_data.get("relatedCategory", target_category)
+    seed = len(existing_slugs)
+    product_img_path = pick_product_image_for_category(cat, seed_idx=seed)
+    
+    thumb_filename = f"{slug}.jpg"
+    thumb_filepath = os.path.join("public", "blog", "thumbnails", thumb_filename)
+    public_thumb_url = f"/blog/thumbnails/{thumb_filename}"
+
+    print(f"Generating editorial thumbnail using product: {product_img_path}")
+    try:
+        create_editorial_thumbnail(
+            product_image_path=product_img_path,
+            title=post_data["title"],
+            category=cat.replace("-", " ").upper(),
+            output_path=thumb_filepath
+        )
+        post_data["image"] = public_thumb_url
+    except Exception as img_err:
+        print(f"Thumbnail generation notice: {img_err}, using direct product image")
+        post_data["image"] = "/" + product_img_path.replace("public/", "")
+
+    print(f"Generated new post: '{post_data['title']}' (slug: {post_data['slug']}, image: {post_data['image']})")
 
     if dry_run:
         print("[DRY RUN] Skipping write to src/data/blogPosts.js")
