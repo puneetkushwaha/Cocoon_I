@@ -1,6 +1,55 @@
 // Curated Editorial & Styling Guides for Cocoon
 export const BLOG_POSTS = [
   {
+    slug: "crochet-scrunchies-eco-chic",
+    title: "Eco\u2011Chic Crochet Scrunchies: The Gentle Art of Milk\u2011Cotton Hair\u2011Accessories",
+    subtitle: "Discover how Cocoon\u2019s hypoallergenic organic milk\u2011cotton scrunchies blend slow\u2011fashion values with timeless Indian craftsmanship for effortless style.",
+    date: "2026-12-01",
+    readTime: "5 min read",
+    author: "Mehak Agarwal",
+    authorRole: "Founder and Lead Artisan at Cocoon",
+    image: "/blog/thumbnails/crochet-scrunchies-eco-chic.jpg",
+    tags: ["Crochet", "Milk Cotton", "Hair Scrunchies", "Sustainable Fashion"],
+    excerpt: "Cocoon\u2019s milk\u2011cotton scrunchies are hand\u2011crocheted in India, offering a soft, hypoallergenic alternative to synthetic hair accessories. Learn the story behind each loop, the eco\u2011impact, and styling ideas that elevate any look.",
+    metaDescription: "Explore Cocoon\u2019s handcrafted milk\u2011cotton scrunchies\u2014hypoallergenic, sustainable, and stylish. Learn the craft, care tips, and why they\u2019re a slow\u2011fashion must.",
+    relatedCategory: "hair-accessories",
+    faqs: [{"question": "What makes Cocoon\u2019s milk\u2011cotton scrunchies different from regular acrylic ones?", "answer": "Cocoon uses 100% organic milk cotton, a hypoallergenic fiber that feels softer than bamboo or acrylic, and each piece is hand\u2011crocheted by Indian artisans, ensuring a zero\u2011waste, slow\u2011fashion product."}, {"question": "How should I care for my milk\u2011cotton crochet hair accessories?", "answer": "Gently hand\u2011wash in lukewarm water with a mild detergent, lay flat to dry away from direct sunlight, and store in a breathable pouch to preserve shape and softness."}],
+    content: `<h2>Why Milk‑Cotton?</h2>
+<p><strong>Milk cotton</strong> is a premium, ultra‑soft fiber harvested from the cotton plant’s seed husk, blended with a touch of milk protein to create a fabric that is naturally breathable, moisture‑wicking, and completely hypoallergenic. For those with sensitive scalps or allergies, it offers a luxurious alternative to synthetic fibers that can cause irritation.</p>
+<p>At Cocoon, we source our milk cotton from certified organic farms in the heart of India. The crops are cultivated without pesticides, and the fibers are processed using low‑impact, water‑saving methods. This commitment to sustainability aligns perfectly with the <em>slow fashion</em> ethos: create less, make it better, and cherish it longer.</p>
+<h2>The Craftsmanship Behind Each Scrunchie</h2>
+<p>Every scrunchie begins as a skein of hand‑spun milk cotton yarn, dyed with natural, plant‑based colors. Our artisans—many of whom are women from rural cooperatives— then crochet each piece using a traditional single‑crochet stitch. This technique creates a dense yet flexible texture that holds hair securely without pulling or breaking strands.</p>
+<ul>
+  <li><strong>Hand‑selection:</strong> Only the softest yarns are chosen for the final product.</li>
+  <li><strong>Precision stitching:</strong> Each loop is counted and tightened to ensure uniform elasticity.</li>
+  <li><strong>Finishing touches:</strong> A tiny, hand‑sewn tag bearing the Cocoon logo guarantees authenticity.</li>
+</ul>
+<p>The result is a scrunchie that feels like a gentle caress, yet is sturdy enough to keep even thick hair in place.</p>
+<h2>Styling Tips for Every Mood</h2>
+<p>Milk‑cotton scrunchies are incredibly versatile. Here are four curated ways to wear them:</p>
+<ul>
+  <li><strong>Casual day‑out:</strong> Pair a pastel‑hued scrunchie with a simple tee and high‑waisted jeans for an effortless, breezy look.</li>
+  <li><strong>Work‑ready polish:</strong> Choose a muted earth tone and pull your hair into a low bun; the scrunchie adds a touch of softness without looking too playful.</li>
+  <li><strong>Evening glam:</strong> Opt for a deep jewel‑tone scrunchie, wrap it around a sleek ponytail, and let the subtle sheen of the milk‑cotton catch the light.</li>
+  <li><strong>Festival flair:</strong> Mix and match multiple colors, braid them together, and let the scrunchies peek through for a boho‑chic vibe.</li>
+</ul>
+<p>Because the fabric is naturally resistant to static, you’ll notice fewer fly‑aways—perfect for those long, flowing days.</p>
+<h2>Caring for Your Crochet Hair‑Accessories</h2>
+<p>To keep your scrunchies looking fresh for years, follow these simple steps:</p>
+<ol>
+  <li>Hand‑wash in lukewarm water with a gentle, plant‑based detergent.</li>
+  <li>Rinse thoroughly, avoiding wringing which can distort the crochet pattern.</li>
+  <li>Lay flat on a clean towel, reshape gently, and let air‑dry away from direct sunlight.</li>
+  <li>Store in a breathable cotton pouch—preferably one of our own mini‑crochet bags—to protect against dust and maintain shape.</li>
+</ol>
+<p>Regular care not only preserves softness but also extends the life of the natural fibers, reinforcing Cocoon’s mission of longevity over disposability.</p>
+<h2>Beyond the Scrunchie: A Commitment to Community</h2>
+<p>Each purchase directly supports the women artisans who crochet our pieces. By paying a fair‑trade wage and providing skill‑development workshops, Cocoon empowers these creators to sustain their families and preserve traditional Indian crochet techniques for future generations.</p>
+<p>When you choose a Cocoon milk‑cotton scrunchie, you’re not just accessorizing— you’re joining a movement that values ethical labor, environmental stewardship, and timeless design.</p>
+<h2>Join the Gentle Revolution</h2>
+<p>Ready to replace your synthetic hair accessories with something kinder to your scalp and the planet? Explore our collection at <a href="https://gococoon.store">gococoon.store</a> and experience the soft, breathable comfort of milk‑cotton crochet. Your hair—and the world—will thank you.</p>`
+  },
+  {
     slug: "slow-spun-milk-cotton-tales",
     title: "Slow\u2011Spun Milk Cotton Tales: The Art of Ethical Crochet Bags",
     subtitle: "Discover how Cocoon\u2019s 100% hypoallergenic milk\u2011cotton crochet bags blend heritage craft, eco\u2011conscious fibers, and modern styling.",
