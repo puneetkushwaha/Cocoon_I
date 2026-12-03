@@ -1,6 +1,53 @@
 // Curated Editorial & Styling Guides for Cocoon
 export const BLOG_POSTS = [
   {
+    slug: "handcrafted-milk-cotton-keychains",
+    title: "Tiny Treasures: The Story Behind Cocoon\u2019s Handcrafted Milk\u2011Cotton Keychains",
+    subtitle: "Discover how organic milk cotton meets slow\u2011fashion craftsmanship in a keychain you\u2019ll want to carry everywhere.",
+    date: "2026-12-03",
+    readTime: "5 min read",
+    author: "Mehak Agarwal",
+    authorRole: "Founder and Lead Artisan at Cocoon",
+    image: "/blog/thumbnails/handcrafted-milk-cotton-keychains.jpg",
+    tags: ["Milk Cotton", "Slow Fashion", "Keychain Styling", "Eco\u2011Friendly Accessories"],
+    excerpt: "Cocoon\u2019s milk\u2011cotton keychains blend hypoallergenic comfort with artisanal flair. Learn the journey from yarn to everyday charm.",
+    metaDescription: "Explore Cocoon\u2019s organic milk\u2011cotton keychains \u2013 eco\u2011friendly, hypoallergenic, and perfect for stylish slow\u2011fashion lovers.",
+    relatedCategory: "keychains",
+    faqs: [{"question": "What makes Cocoon\u2019s keychains different from regular accessories?", "answer": "Each Cocoon keychain is crocheted from 100% organic milk cotton, a hypoallergenic fiber cultivated in India, ensuring softness, durability, and a zero\u2011chemical footprint."}, {"question": "How should I care for my milk\u2011cotton keychain?", "answer": "Gently hand\u2011wash in lukewarm water with a mild detergent, reshape while damp, and lay flat to dry; this preserves the stitch integrity and the natural softness of the milk cotton."}],
+    content: `<h2>The Birth of a Keychain</h2>
+<p>At Cocoon, we began with bags and bandanas, but a tiny, portable companion soon called for its own story: the keychain. While many keychains are mass‑produced from synthetic plastics, we asked ourselves, <strong>what if a keychain could be as gentle on skin as it is on the planet?</strong> The answer lay in our signature material – organic milk cotton.</p>
+
+<h2>Why Milk Cotton Matters</h2>
+<p>Milk cotton is harvested from cotton plants that are nurtured without pesticides, and the fibers are blended with a trace of milk protein, giving them an ultra‑soft hand‑feel. This makes the yarn naturally hypoallergenic – perfect for those with sensitive skin. Moreover, the cultivation process uses significantly less water than conventional cotton, aligning with Cocoon’s commitment to sustainable slow fashion.</p>
+
+<h2>Design Details: From Yarn to Charm</h2>
+<p>Every keychain starts as a skein of hand‑spun milk‑cotton yarn, dyed in low‑impact, plant‑based colors. Our artisans then:</p>
+<ul>
+  <li><strong>Sketch a miniature silhouette</strong> – from classic circles to playful animal shapes.</li>
+  <li><strong>Crochet a compact, sturdy base</strong> using a tight single‑crochet stitch that resists stretching.</li>
+  <li><strong>Attach a brass or recycled‑metal keyring</strong> that is securely looped through a reinforced eyelet.</li>
+  <li><strong>Finish with a gentle block</strong> to set the shape and enhance durability.</li>
+</ul>
+<p>The result is a lightweight, tactile accessory that feels like a soft whisper against your hand, yet holds keys, charms, or tiny notes with confidence.</p>
+
+<h2>Styling Your Cocoon Keychain</h2>
+<p>Because each piece is handcrafted, no two keychains are identical – a subtle way to express individuality. Pair them with:</p>
+<ul>
+  <li>A milk‑cotton bag for a coordinated, monochrome look.</li>
+  <li>Leather or metal keyrings for a mixed‑material vibe.</li>
+  <li>Vintage backpacks or modern tote bags to showcase the contrast between tradition and contemporary style.</li>
+</ul>
+<p>Our customers love slipping a tiny crochet flower onto their laptop zipper or attaching a pastel‑hued circle to a set of house keys – it instantly upgrades an everyday object into a conversation starter.</p>
+
+<h2>Caring for Your Crochet Companion</h2>
+<p>Maintaining the softness of milk cotton is simple. Hand‑wash in lukewarm water with a gentle, plant‑based detergent, rinse thoroughly, and lay flat on a clean towel to dry. Avoid wringing, as the delicate fibers can lose shape. With proper care, a Cocoon keychain can accompany you for years, softening even further with each wash.</p>
+
+<h2>Beyond the Product: A Commitment to Community</h2>
+<p>Every keychain is not just an accessory; it’s a thread that weaves together the lives of rural artisans in India, fair‑wage practices, and eco‑conscious consumers worldwide. By choosing a Cocoon keychain, you support a supply chain that values people and planet over profit.</p>
+
+<p>Whether you’re looking for a petite gift, a personal talisman, or a sustainable fashion statement, our milk‑cotton keychains embody the philosophy of slow fashion – beautiful, purposeful, and responsibly made.</p>`
+  },
+  {
     slug: "organic-milk-cotton-mobile-covers",
     title: "Cocoon\u2019s Crochet Mobile Covers: Soft, Sustainable Style for Your Phone",
     subtitle: "Discover how 100% hypoallergenic organic milk cotton crochet transforms everyday tech into a gentle, heirloom\u2011worthy accessory.",
