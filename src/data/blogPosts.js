@@ -1,6 +1,51 @@
 // Curated Editorial & Styling Guides for Cocoon
 export const BLOG_POSTS = [
   {
+    slug: "milk-cotton-bandana-legacy",
+    title: "The Timeless Allure of Milk Cotton Bandanas: Craft, Care, and Style",
+    subtitle: "Discover how Cocoon's organic milk cotton bandanas blend slow\u2011fashion ethics with effortless Indian chic.",
+    date: "2026-12-05",
+    readTime: "5 min read",
+    author: "Mehak Agarwal",
+    authorRole: "Founder and Lead Artisan at Cocoon",
+    image: "/blog/thumbnails/milk-cotton-bandana-legacy.jpg",
+    tags: ["Organic", "Slow Fashion", "Crochet", "Accessories"],
+    excerpt: "Cocoon's milk cotton bandanas are hand\u2011crocheted, hypoallergenic treasures that celebrate heritage and modern style. Learn how each piece is born from sustainable practices and timeless design.",
+    metaDescription: "Explore Cocoon's handcrafted organic milk cotton bandanas \u2013 sustainable, hypoallergenic, and perfect for any style.",
+    relatedCategory: "bandanas",
+    faqs: [{"question": "What makes Cocoon's milk cotton bandanas hypoallergenic?", "answer": "Our bandanas are woven from 100% organic milk cotton, a fiber naturally free from harsh chemicals and pesticides, ensuring a gentle touch for even the most sensitive skin."}, {"question": "How should I care for my milk cotton bandana?", "answer": "Hand\u2011wash in lukewarm water with a mild, plant\u2011based detergent, lay flat to dry, and avoid direct sunlight to preserve colour and softness."}],
+    content: `<h2>From Farm to Fiber: The Birth of Milk Cotton</h2>
+<p>At Cocoon, every bandana starts its journey in the verdant fields of India where dairy farms practice regenerative agriculture. The milk cotton plant, a hybrid of cotton and milk protein fibers, yields a yarn that is <strong>silky, breathable, and naturally antimicrobial</strong>. Because the fibers are harvested without synthetic pesticides, they retain a purity that is rare in today’s fast‑fashion market.</p>
+
+<h2>The Artisan’s Touch: Hand‑Crocheting Each Square</h2>
+<p>Our team of master crocheters, many of whom have inherited the craft from grandparents, transforms the raw yarn into a <strong>square of tactile poetry</strong>. Each stitch is counted, each tension adjusted, ensuring uniform density and a flawless drape. The process is deliberately slow – a celebration of <em>slow fashion</em> – allowing us to embed intention into every loop.</p>
+
+<h2>Design Language: Patterns that Speak</h2>
+<p>We draw inspiration from Indian folk art, contemporary geometry, and the subtle hues of sunrise over the Ganges. The result is a collection of bandanas that can be tied as a neck scarf, a headwrap, or a chic wrist accessory. Below are three signature styles:</p>
+<ul>
+  <li><strong>Desert Dusk:</strong> Earthy terracotta with delicate white chevron, perfect for a boho‑vibe.</li>
+  <li><strong>Monsoon Mist:</strong> Soft teal and ivory, echoing the monsoon clouds, ideal for a subtle pop of colour.</li>
+  <li><strong>Royal Rani:</strong> Rich maroon with gold‑thread accents, a nod to regal Indian heritage.</li>
+</ul>
+
+<h2>Why Choose Milk Cotton Over Conventional Cotton?</h2>
+<p>Beyond its hypoallergenic nature, milk cotton offers superior moisture‑wicking properties, keeping you cool in summer and warm in winter. Its natural elasticity means the bandana retains shape after countless washes, reducing waste and extending the garment’s life cycle.</p>
+
+<h2>Styling Tips from the Cocoon Studio</h2>
+<p>Our artisans love to experiment. Here are three ways to make a statement:</p>
+<ul>
+  <li><strong>Head‑to‑Shoulder Wrap:</strong> Fold the bandana diagonally, place the centre at the back of the head, and tie the ends at the front for an instant bohemian look.</li>
+  <li><strong>Layered Neckwear:</strong> Pair a smaller milk cotton bandana under a chunky necklace; the soft texture adds depth without competing with accessories.</li>
+  <li><strong>Bag Accent:</strong> Slip a bandana through the handle of a tote for a splash of colour that can be swapped daily.</li>
+</ul>
+
+<h2>Sustainability at Every Step</h2>
+<p>From the farm’s water‑conserving irrigation to the artisan’s hand‑crafted process, every phase reduces carbon footprint. We package each bandana in recycled, biodegradable tissue, and ship using carbon‑neutral logistics partners. By choosing Cocoon, you support a circular economy that honors both people and planet.</p>
+
+<h2>Join the Milk Cotton Movement</h2>
+<p>When you wrap a Cocoon bandana around yourself, you’re not just accessorising – you’re part of a story that spans generations of Indian craftsmanship, modern sustainability, and personal expression. Explore the full collection at <a href="https://gococoon.store/bandanas" target="_blank">gococoon.store</a> and experience the gentle luxury of milk cotton.</p>`
+  },
+  {
     slug: "handcrafted-milk-cotton-keychains",
     title: "Tiny Treasures: The Story Behind Cocoon\u2019s Handcrafted Milk\u2011Cotton Keychains",
     subtitle: "Discover how organic milk cotton meets slow\u2011fashion craftsmanship in a keychain you\u2019ll want to carry everywhere.",
