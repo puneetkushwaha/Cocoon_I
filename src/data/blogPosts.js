@@ -1,6 +1,47 @@
 // Curated Editorial & Styling Guides for Cocoon
 export const BLOG_POSTS = [
   {
+    slug: "organic-milk-cotton-belt-chronicles",
+    title: "The Gentle Belt: Organic Milk\u2011Cotton Elegance Meets Slow Fashion",
+    subtitle: "Discover how Cocoon\u2019s hypoallergenic milk\u2011cotton belts blend heritage craft, eco\u2011conscious comfort, and modern styling.",
+    date: "2026-12-06",
+    readTime: "5 min read",
+    author: "Mehak Agarwal",
+    authorRole: "Founder and Lead Artisan at Cocoon",
+    image: "/blog/thumbnails/organic-milk-cotton-belt-chronicles.jpg",
+    tags: ["Organic Fashion", "Milk Cotton", "Handcrafted Belts", "Slow Style"],
+    excerpt: "Cocoon reimagines the everyday belt with 100% organic milk\u2011cotton, delivering softness, durability, and a story woven by Indian artisans. Learn how this sustainable accessory can elevate any wardrobe while honoring the planet.",
+    metaDescription: "Explore Cocoon's handcrafted organic milk\u2011cotton belts \u2013 a hypoallergenic, slow\u2011fashion staple that marries heritage craft with modern style.",
+    relatedCategory: "belts",
+    faqs: [{"question": "What makes Cocoon\u2019s milk\u2011cotton belts hypoallergenic?", "answer": "Our belts are woven from 100% organic milk\u2011cotton, a fiber naturally free of harsh chemicals and pesticides, ensuring a gentle touch for even the most sensitive skin."}, {"question": "How should I care for my organic milk\u2011cotton belt?", "answer": "Hand\u2011wash in cool water with a mild detergent, lay flat to dry, and store away from direct sunlight to preserve softness and color."}],
+    content: `<h2>From Farm to Fashion: The Journey of a Milk‑Cotton Belt</h2>
+<p><strong>Every Cocoon belt begins its life on a sustainable dairy farm</strong> where the cotton is harvested as a by‑product of milk production. This symbiotic relationship reduces waste and yields a fiber that is exceptionally soft, breathable, and naturally hypoallergenic. After the cotton is carefully cleaned, it is spun on low‑impact looms in the hands of our skilled artisans in rural India.</p>
+<h2>The Artisan’s Touch</h2>
+<p>Our weavers employ a centuries‑old crochet technique, adapting it to create a sturdy yet supple belt. Each loop is tightened by hand, allowing the artisan to control tension and ensure uniform density. This meticulous process gives the belt its signature <strong>light‑as‑air feel</strong> while maintaining the strength needed to hold up jeans, dresses, or traditional Indian attire.</p>
+<h2>Design Philosophy: Simplicity Meets Versatility</h2>
+<p>We believe a belt should be a silent partner in style, not a loud statement. Hence, our designs are minimalistic, featuring clean lines and subtle textures that complement any outfit. The natural off‑white hue of milk‑cotton acts as a neutral canvas, easily paired with bold colors or soft pastels.</p>
+<ul>
+  <li><strong>Classic Loop:</strong> A single, wide loop that slides effortlessly over any waistband.</li>
+  <li><strong>Adjustable Knot:</strong> A handcrafted knot that lets you fine‑tune the fit without metal hardware.</li>
+  <li><strong>Embellished Edge:</strong> Delicate crochet fringe or a thin strip of organic hemp for an extra touch of personality.</li>
+</ul>
+<h2>Styling the Milk‑Cotton Belt</h2>
+<p>Because the belt is both breathable and flexible, it works beautifully across seasons. Pair it with high‑waisted denim for a casual day out, or cinch a flowing maxi dress for an ethereal evening look. In traditional Indian ensembles, the belt adds structure to a saree drape or a lehenga skirt, while staying true to the garment’s organic roots.</p>
+<h2>Why Slow Fashion Matters</h2>
+<p>Choosing a Cocoon belt is a conscious decision to support <strong>slow fashion</strong>. Each belt is made in limited batches, reducing overproduction and allowing us to pay fair wages to our artisans. The use of organic milk‑cotton eliminates synthetic fibers, cutting down micro‑plastic pollution and offering a biodegradable end‑of‑life option.</p>
+<h2>Care Tips for Longevity</h2>
+<p>To keep your belt looking fresh:</p>
+<ul>
+  <li>Hand‑wash in lukewarm water with a gentle, plant‑based detergent.</li>
+  <li>Avoid wringing; instead, press out excess water gently.</li>
+  <li>Lay flat on a clean towel to dry, away from direct sunlight.</li>
+  <li>Store in a breathable cotton bag to protect against dust and moths.</li>
+</ul>
+<p>By treating your belt with love, it will age gracefully, developing a soft, lived‑in patina that tells the story of every adventure you share.</p>
+<h2>Conclusion: A Belt That Feels Like a Hug</h2>
+<p>At Cocoon, we see the belt not merely as an accessory, but as a <strong>soft embrace</strong> that ties together sustainability, craftsmanship, and personal style. Whether you’re dressing for a board meeting or a weekend market, our organic milk‑cotton belts promise comfort, durability, and a touch of mindful luxury.</p>`
+  },
+  {
     slug: "milk-cotton-bandana-legacy",
     title: "The Timeless Allure of Milk Cotton Bandanas: Craft, Care, and Style",
     subtitle: "Discover how Cocoon's organic milk cotton bandanas blend slow\u2011fashion ethics with effortless Indian chic.",
