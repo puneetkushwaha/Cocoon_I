@@ -1,6 +1,50 @@
 // Curated Editorial & Styling Guides for Cocoon
 export const BLOG_POSTS = [
   {
+    slug: "milk-cotton-bag-odyssey",
+    title: "The Milk\u2011Cotton Bag Odyssey: From Loom to Lifestyle",
+    subtitle: "Explore how Cocoon\u2019s hypoallergenic organic milk\u2011cotton crochet bags redefine slow fashion and effortless styling.",
+    date: "2026-12-07",
+    readTime: "5 min read",
+    author: "Mehak Agarwal",
+    authorRole: "Founder and Lead Artisan at Cocoon",
+    image: "/blog/thumbnails/milk-cotton-bag-odyssey.jpg",
+    tags: ["Organic Milk Cotton", "Crochet Bags", "Slow Fashion", "Sustainable Accessories"],
+    excerpt: "Discover the journey of Cocoon\u2019s milk\u2011cotton crochet bags\u2014from hand\u2011spun yarn to heirloom\u2011worthy tote. Learn how these hypoallergenic pieces blend heritage craft with modern style.",
+    metaDescription: "Dive into Cocoon\u2019s milk\u2011cotton bag odyssey, where organic cotton meets slow fashion for timeless, hypoallergenic style.",
+    relatedCategory: "bags",
+    faqs: [{"question": "What makes Cocoon\u2019s milk\u2011cotton bags hypoallergenic?", "answer": "Cocoon uses 100% organic milk cotton, a naturally soft and breathable fiber free from harsh chemicals, making each crochet bag safe for sensitive skin."}, {"question": "How can I care for my milk\u2011cotton crochet bag?", "answer": "Hand\u2011wash gently in cold water with a mild detergent, reshape while damp, and lay flat to dry. Avoid direct sunlight to preserve colour and fibre integrity."}],
+    content: `<h2>The Heritage of Milk‑Cotton Crochet Bags</h2>
+<p>At Cocoon, every bag begins its life in the quiet villages of India where generations of artisans have spun milk‑cotton yarn by hand. Unlike conventional cotton, milk cotton is harvested from the cotton plant’s seed fibers that are naturally softer and more absorbent, giving it a silk‑like drape without the need for synthetic blends. This heritage yarn becomes the heart of each crochet bag, infusing it with a story that is both sustainable and deeply personal.</p>
+
+<h2>Why Milk‑Cotton Redefines Slow Fashion</h2>
+<p><strong>Slow fashion is about intentionality, durability, and respect for the planet.</strong> Our bags embody these principles in three ways:</p>
+<ul>
+  <li><strong>Organic Origin:</strong> Certified organic milk cotton eliminates pesticides, protecting ecosystems and the health of our artisans.</li>
+  <li><strong>Handcrafted Quality:</strong> Each stitch is made by skilled crocheters who spend hours perfecting tension, ensuring the bag holds shape while remaining feather‑light.</li>
+  <li><strong>Timeless Design:</strong> Classic silhouettes—tote, satchel, and cross‑body—are deliberately minimal, allowing them to transcend seasonal trends.</li>
+</ul>
+
+<h2>Design Philosophy: Function Meets Elegance</h2>
+<p>Our bags are not merely accessories; they are functional heirlooms. The interior pockets are woven from the same milk‑cotton yarn, providing a gentle cradle for phones, notebooks, and even delicate cosmetics. The exterior features reinforced crochet loops that distribute weight evenly, preventing sagging. Because the yarn is naturally hypoallergenic, you can carry your essentials without worrying about skin irritation—a subtle luxury that many synthetic bags cannot claim.</p>
+
+<h2>Styling Your Milk‑Cotton Bag</h2>
+<p>Whether you’re heading to a bustling market or a quiet coffee shop, a Cocoon bag adapts effortlessly. Pair a neutral‑tinted tote with a flowing maxi dress for an ethereal look, or contrast a deep‑emerald satchel against a crisp white shirt for a pop of colour. The bag’s texture adds depth to minimalist outfits, while its understated elegance complements bold prints.</p>
+<ul>
+  <li>Layer with a matching milk‑cotton waist wrap for a coordinated ensemble.</li>
+  <li>Attach a hand‑woven keychain for a touch of personal flair.</li>
+  <li>Mix and match with our crochet scrunchies for a cohesive, eco‑chic vibe.</li>
+</ul>
+
+<h2>From Artisan to Owner: The Ethical Journey</h2>
+<p>When you purchase a Cocoon bag, you are supporting a transparent supply chain. Every step—from seed to stitch—is documented, and a portion of each sale funds community health initiatives that provide clean water and nutrition to the very families who spin the milk‑cotton. This closed‑loop model ensures that the joy of owning a beautiful bag is shared with the hands that created it.</p>
+
+<h2>Future Horizons: Innovations in Milk‑Cotton Craft</h2>
+<p>We are constantly experimenting with natural dyes derived from turmeric, indigo, and hibiscus to expand our colour palette while staying true to eco‑friendly practices. Upcoming collections will explore modular bag designs that can be re‑configured, allowing you to transform a tote into a clutch with a simple set of detachable straps—proof that tradition and innovation can coexist beautifully.</p>
+
+<p>Embrace the odyssey of milk‑cotton crochet bags and let each stitch remind you that style, sustainability, and soul can be woven together in a single, timeless piece.</p>`
+  },
+  {
     slug: "organic-milk-cotton-belt-chronicles",
     title: "The Gentle Belt: Organic Milk\u2011Cotton Elegance Meets Slow Fashion",
     subtitle: "Discover how Cocoon\u2019s hypoallergenic milk\u2011cotton belts blend heritage craft, eco\u2011conscious comfort, and modern styling.",
