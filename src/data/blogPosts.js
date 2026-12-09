@@ -1,6 +1,56 @@
 // Curated Editorial & Styling Guides for Cocoon
 export const BLOG_POSTS = [
   {
+    slug: "handcrafted-milk-cotton-mobile-covers-2024",
+    title: "Why Handcrafted Milk\u2011Cotton Mobile Covers Are the Future of Sustainable Style",
+    subtitle: "Explore how Cocoon\u2019s 100% hypoallergenic organic milk cotton covers blend slow\u2011fashion ethos with everyday tech protection.",
+    date: "2026-12-09",
+    readTime: "5 min read",
+    author: "Mehak Agarwal",
+    authorRole: "Founder and Lead Artisan at Cocoon",
+    image: "/blog/thumbnails/handcrafted-milk-cotton-mobile-covers-2024.jpg",
+    tags: ["Sustainable Tech", "Organic Cotton", "Handmade Accessories", "Slow Fashion"],
+    excerpt: "Cocoon\u2019s crochet mobile covers turn your phone into a soft, breathable accessory that protects and pampers. Made from organic milk cotton, each piece is a tiny heirloom for the digital age.",
+    metaDescription: "Discover Cocoon\u2019s handcrafted organic milk cotton mobile covers\u2014hypoallergenic, eco\u2011friendly, and stylish. A slow\u2011fashion upgrade for your phone.",
+    relatedCategory: "mobile-covers",
+    faqs: [{"question": "Are Cocoon\u2019s mobile covers truly hypoallergenic?", "answer": "Yes, every cover is woven from 100% organic milk cotton, a naturally hypoallergenic fiber that is gentle on skin and safe for those with sensitivities."}, {"question": "How do I clean and maintain a crochet mobile cover?", "answer": "Cocoon recommends hand\u2011washing in lukewarm water with a mild, plant\u2011based detergent, then laying flat to dry. This preserves the softness and shape of the milk cotton."}],
+    content: `<h2>The Story Behind Milk‑Cotton Mobile Covers</h2>
+<p>When we first set out to re‑imagine everyday accessories, the phone case seemed like the perfect canvas. In India’s bustling textile villages, artisans have long woven <strong>organic milk cotton</strong> into blankets, scarves, and heirloom pieces. By translating that heritage into a <em>mobile cover</em>, Cocoon bridges generations: the ancient art of crochet meets the modern need for phone protection.</p>
+
+<h2>Craftsmanship Meets Protection</h2>
+<p>Each cover begins as a skein of hand‑spun milk cotton yarn, harvested from farms that practice zero‑pesticide cultivation. The yarn is then dyed with low‑impact, plant‑based colors that retain vibrancy without harming waterways. Our artisans follow a <strong>slow‑fashion</strong> workflow:</p>
+<ul>
+  <li>Design sketch – inspired by Indian motifs and contemporary minimalism.</li>
+  <li>Pattern drafting – ensuring a snug fit for popular phone models while allowing room for wireless charging.</li>
+  <li>Hand‑crocheting – each stitch is counted, creating a breathable, shock‑absorbing lattice.</li>
+  <li>Finishing – edges are reinforced with a subtle cotton fringe, and a tiny loop is added for easy attachment to bags or keychains.</li>
+</ul>
+<p>The result is a cover that cushions drops, absorbs fingerprints, and lets your device “breathe,” reducing heat buildup compared to plastic shells.</p>
+
+<h2>Styling Your Phone the Cocoon Way</h2>
+<p>Because milk cotton is naturally soft and lightweight, it adds a tactile elegance to any outfit. Pair a pastel‑pink cover with a matching bandana for a coordinated look, or contrast a deep indigo cover with a bright crochet bag for a pop of color. The covers are also <strong>hypoallergenic</strong>, making them ideal for children, seniors, or anyone prone to skin irritation.</p>
+<p>Here are three styling ideas:</p>
+<ul>
+  <li><strong>Monochrome Minimalism:</strong> Choose a muted ivory cover and match it with a sleek white tote for a clean, airy aesthetic.</li>
+  <li><strong>Boho Chic:</strong> Opt for a hand‑dyed marigold cover, pair it with a woven waist wrap, and let the natural fibers tell a story.</li>
+  <li><strong>Urban Edge:</strong> A charcoal‑gray cover paired with a leather backpack creates a balanced contrast of textures.</li>
+</ul>
+
+<h2>Caring for Your Crochet Cover</h2>
+<p>To keep the cover looking fresh, follow these gentle care steps:</p>
+<ul>
+  <li>Hand‑wash in lukewarm water with a mild, biodegradable detergent.</li>
+  <li>Avoid wringing; press the water out gently.</li>
+  <li>Lay flat on a clean towel to dry, reshaping if necessary.</li>
+  <li>Store in a breathable cotton pouch when not in use to prevent dust buildup.</li>
+</ul>
+<p>These practices honor the <em>slow‑fashion</em> principle of longevity, ensuring your mobile cover becomes a beloved heirloom rather than a disposable trend.</p>
+
+<h2>Why Choose Cocoon’s Milk‑Cotton Covers?</h2>
+<p>Beyond aesthetics, each cover represents a commitment to ethical sourcing, fair wages for artisans, and a reduced carbon footprint. By opting for a handcrafted milk‑cotton mobile cover, you support a circular economy where fashion, function, and the planet coexist harmoniously.</p>
+<p>Join us in redefining tech accessories—one stitch at a time.</p>`
+  },
+  {
     slug: "organic-milk-cotton-hair-embellishments",
     title: "The Gentle Art of Milk\u2011Cotton Hair Accessories",
     subtitle: "How Cocoon\u2019s 100% organic milk cotton transforms scrunchies, headbands and clips into slow\u2011fashion heirlooms",
