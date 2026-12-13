@@ -1,6 +1,51 @@
 // Curated Editorial & Styling Guides for Cocoon
 export const BLOG_POSTS = [
   {
+    slug: "milk-cotton-hair-rituals",
+    title: "The Gentle Art of Milk\u2011Cotton Hair Accessories",
+    subtitle: "How Cocoon\u2019s hypoallergenic organic milk cotton pieces elevate slow\u2011fashion styling for every hair type",
+    date: "2026-12-13",
+    readTime: "5 min read",
+    author: "Mehak Agarwal",
+    authorRole: "Founder and Lead Artisan at Cocoon",
+    image: "/blog/thumbnails/milk-cotton-hair-rituals.jpg",
+    tags: ["Milk Cotton", "Slow Fashion", "Hair Care", "Handcrafted"],
+    excerpt: "Discover why Cocoon\u2019s organic milk\u2011cotton scrunchies and hair bands are the ultimate blend of comfort, sustainability, and style. Each piece tells a story of mindful craftsmanship.",
+    metaDescription: "Explore Cocoon\u2019s organic milk cotton hair accessories\u2014hypoallergenic, handcrafted, and perfect for slow\u2011fashion lovers.",
+    relatedCategory: "hair-accessories",
+    faqs: [{"question": "Why choose milk cotton for hair accessories?", "answer": "Milk cotton is naturally soft, breathable, and 100% hypoallergenic, making it ideal for sensitive scalps and reducing hair breakage compared to synthetic fibers."}, {"question": "How are Cocoon\u2019s scrunchies made?", "answer": "Each scrunchie is crocheted by skilled artisans in India using certified organic milk cotton yarn, dyed with low\u2011impact, plant\u2011based colors, and finished with a hand\u2011sewn loop for durability."}],
+    content: `<h2>The Roots of Milk‑Cotton Hair Care</h2>
+<p>At Cocoon, we believe that the first step to a beautiful hairstyle is a gentle foundation. <strong>Organic milk cotton</strong> is harvested from cotton plants that are cross‑bred with a protein‑rich milk fiber, resulting in a yarn that feels like a whisper against the skin. Its natural elasticity and moisture‑wicking properties keep hair from snagging while allowing the scalp to breathe.</p>
+
+<h2>From Field to Fiber: A Slow‑Fashion Journey</h2>
+<p>Our artisans begin with seed‑to‑stalk cultivation in the fertile soils of Gujarat. The cotton is hand‑picked, sorted, and spun on low‑speed, wooden spindles to preserve the fiber’s integrity. This <em>slow‑spun</em> approach reduces energy consumption and ensures each strand retains the softness that defines milk cotton.</p>
+<ul>
+  <li><strong>Organic certification:</strong> No synthetic pesticides or GMOs.</li>
+  <li><strong>Hypoallergenic guarantee:</strong> Tested for skin irritation, ideal for children and adults alike.</li>
+  <li><strong>Eco‑friendly dyeing:</strong> Plant‑based pigments that fade gracefully without harsh chemicals.</li>
+</ul>
+
+<h2>Design Philosophy: Function Meets Poetry</h2>
+<p>Every hair accessory we create starts with a sketch inspired by Indian textile heritage—think paisley motifs, subtle ikat shadows, and the rhythmic loops of traditional crochet. The designs are then translated into patterns that balance <strong>stretch</strong> and <strong>hold</strong>. Our scrunchies, for example, feature a double‑crochet base that expands to accommodate thick curls yet gently releases without leaving a crease.</p>
+
+<h2>Styling Tips for Every Mood</h2>
+<p>Milk‑cotton accessories are versatile enough to transition from a morning yoga session to an evening soirée. Here are three curated looks:</p>
+<ul>
+  <li><strong>Boho Breeze:</strong> Pair a muted terracotta scrunchie with loose beach waves. The breathable yarn keeps the hair in place while adding a pop of earthy color.</li>
+  <li><strong>Office Elegance:</strong> Choose a sleek navy hair band to tame a sleek ponytail. The low‑shine finish looks polished without the stiffness of elastic.</li>
+  <li><strong>Night‑Out Glam:</strong> Stack two contrasting scrunchies—one pastel, one deep jewel tone—for a layered effect that catches the light.</li>
+</ul>
+
+<h2>Care Instructions: Extending the Life of Your Accessories</h2>
+<p>To preserve the integrity of the milk‑cotton fibers, we recommend hand‑washing in lukewarm water with a mild, biodegradable detergent. Gently squeeze out excess water—do not wring. Lay flat on a clean towel to air‑dry, away from direct sunlight. With proper care, a Cocoon scrunchie can accompany you for years, growing softer with each wash.</p>
+
+<h2>Why Supporting Artisans Matters</h2>
+<p>Each piece is a testament to the skill of women artisans who have inherited crochet techniques passed down through generations. By purchasing a Cocoon hair accessory, you are directly supporting fair wages, community education programs, and the preservation of traditional crafts in rural India.</p>
+
+<h2>Join the Milk‑Cotton Movement</h2>
+<p>When you choose Cocoon, you are not just buying a product—you are embracing a philosophy that values <strong>mindful consumption</strong>, <strong>environmental stewardship</strong>, and <strong>timeless style</strong>. Let your hair accessories tell a story of softness, sustainability, and artisanal pride.</p>`
+  },
+  {
     slug: "handwoven-milk-cotton-bag-story",
     title: "The Art of Carrying: Handwoven Milk\u2011Cotton Bags Redefine Slow Fashion",
     subtitle: "Discover how Cocoon\u2019s 100% hypoallergenic organic milk\u2011cotton crochet bags blend heritage weaving, eco\u2011conscious design, and timeless style.",
