@@ -1,6 +1,58 @@
 // Curated Editorial & Styling Guides for Cocoon
 export const BLOG_POSTS = [
   {
+    slug: "milk-cotton-belt-journey",
+    title: "Gentle Embrace: Organic Milk\u2011Cotton Crochet Belts for Slow Fashion",
+    subtitle: "Discover how Cocoon\u2019s hand\u2011crocheted milk\u2011cotton belts blend hypoallergenic comfort, timeless design, and ethical slow\u2011fashion values.",
+    date: "2026-12-14",
+    readTime: "5 min read",
+    author: "Mehak Agarwal",
+    authorRole: "Founder and Lead Artisan at Cocoon",
+    image: "/blog/thumbnails/milk-cotton-belt-journey.jpg",
+    tags: ["Organic Fashion", "Handcrafted Belts", "Milk Cotton", "Slow Fashion"],
+    excerpt: "Cocoon\u2019s new line of milk\u2011cotton crochet belts offers a breathable, skin\u2011friendly alternative to conventional accessories. Each piece is a testament to Indian craftsmanship and sustainable design.",
+    metaDescription: "Explore Cocoon\u2019s organic milk\u2011cotton crochet belts\u2014hypoallergenic, handcrafted, and perfect for slow\u2011fashion lovers.",
+    relatedCategory: "belts",
+    faqs: [{"question": "What makes Cocoon\u2019s belts different from regular fabric belts?", "answer": "Cocoon\u2019s belts are crocheted from 100% organic milk cotton grown in India, making them naturally hypoallergenic, ultra\u2011soft, and biodegradable\u2014unlike synthetic or blended fabrics."}, {"question": "How should I care for my milk\u2011cotton crochet belt?", "answer": "Hand wash in lukewarm water with a mild, plant\u2011based detergent, reshape while damp, and air\u2011dry flat. Avoid harsh chemicals and direct sunlight to preserve colour and elasticity."}],
+    content: `<h2>The Birth of a Belt</h2>
+<p>When we first began experimenting with milk cotton, the idea of a belt seemed almost inevitable. The fiber’s natural elasticity and buttery softness make it an ideal candidate for a waist‑wrap that hugs without digging. At Cocoon, every belt starts as a story—an intention to create an accessory that feels like a second skin while championing slow fashion.</p>
+
+<h2>Materials &amp; Process</h2>
+<p><strong>Organic milk cotton</strong> is harvested from farms that practice zero‑pesticide cultivation. The fibers are hand‑spun, then dyed using low‑impact, vegetable‑based colors. Our artisans in Jaipur and Varanasi then crochet the belts using a single, sturdy stitch that gives the piece structure without sacrificing flexibility.</p>
+<ul>
+  <li><strong>Fiber selection:</strong> Only the longest, most resilient stalks are chosen, ensuring durability.</li>
+  <li><strong>Spinning:</strong> Traditional hand‑spinning wheels are used, preserving the tactile quality of the yarn.</li>
+  <li><strong>Dyeing:</strong> Natural indigo, turmeric, and madder root provide a palette that ages gracefully.</li>
+  <li><strong>Crocheting:</strong> Artisans work in small batches, counting each stitch to maintain uniform tension.</li>
+</ul>
+<p>The result is a belt that retains its shape, resists fraying, and remains breathable—perfect for both warm summer days and cooler evenings.</p>
+
+<h2>Styling the Milk‑Cotton Belt</h2>
+<p>Because the material is so gentle, it pairs beautifully with a wide range of outfits. Here are three curated looks:</p>
+<ul>
+  <li><strong>Boho‑Chic:</strong> Slip a flowing maxi dress over a <em>soft milk‑cotton belt</em> to define the waist and add a tactile contrast.</li>
+  <li><strong>Urban Minimalist:</strong> Wear the belt over high‑waisted denim for a clean silhouette; the subtle texture adds depth without overpowering.</li>
+  <li><strong>Traditional Fusion:</strong> Pair a hand‑woven silk kurta with a milk‑cotton belt for a harmonious blend of heritage fabrics.</li>
+</ul>
+<p>Each belt features a discreet, stainless‑steel clasp that can be swapped for a wooden toggle, allowing you to personalize the finish.</p>
+
+<h2>Caring for Your Belt</h2>
+<p>Milk cotton loves gentle treatment. To keep your belt looking fresh:</p>
+<ul>
+  <li>Hand wash in cool water; avoid machine cycles.</li>
+  <li>Use a pH‑neutral, plant‑based soap.</li>
+  <li>Lay flat to dry away from direct sunlight.</li>
+  <li>Store folded, not hung, to prevent stretching.</li>
+</ul>
+<p>Following these steps ensures the belt retains its softness and colour for years, becoming a true heirloom piece.</p>
+
+<h2>The Future of Slow‑Fashion Belts</h2>
+<p>At Cocoon, we view each belt as a stepping stone toward a circular wardrobe. Our upcoming line will incorporate reclaimed milk‑cotton yarn from previous collections, further reducing waste. By choosing a Cocoon belt, you’re not just accessorising—you’re supporting a regenerative ecosystem that values artisans, farmers, and the planet.</p>
+
+<h2>Join the Gentle Revolution</h2>
+<p>We invite you to experience the quiet luxury of a milk‑cotton crochet belt. Feel the difference of a hypoallergenic, breathable accessory that respects both your skin and the earth. Visit <a href="https://gococoon.store">gococoon.store</a> to explore the full collection and become part of a community that believes fashion should be kind, thoughtful, and beautifully handmade.</p>`
+  },
+  {
     slug: "milk-cotton-hair-rituals",
     title: "The Gentle Art of Milk\u2011Cotton Hair Accessories",
     subtitle: "How Cocoon\u2019s hypoallergenic organic milk cotton pieces elevate slow\u2011fashion styling for every hair type",
