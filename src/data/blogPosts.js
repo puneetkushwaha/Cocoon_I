@@ -1,6 +1,60 @@
 // Curated Editorial & Styling Guides for Cocoon
 export const BLOG_POSTS = [
   {
+    slug: "milk-cotton-scrunchie-renaissance",
+    title: "The Rise of Milk\u2011Cotton Scrunchies: Eco\u2011Chic Hair Artistry",
+    subtitle: "Discover how Cocoon\u2019s 100% hypoallergenic organic milk cotton scrunchies blend slow fashion, comfort, and timeless Indian craftsmanship.",
+    date: "2026-12-19",
+    readTime: "5 min read",
+    author: "Mehak Agarwal",
+    authorRole: "Founder and Lead Artisan at Cocoon",
+    image: "/blog/thumbnails/milk-cotton-scrunchie-renaissance.jpg",
+    tags: ["Hair", "Sustainable Fashion", "Organic Milk Cotton", "Artisan Craft"],
+    excerpt: "Cocoon\u2019s handcrafted milk\u2011cotton scrunchies are redefining hair accessories with softness, sustainability, and Indian heritage. Learn the story behind each loop and how to style them responsibly.",
+    metaDescription: "Explore Cocoon's organic milk\u2011cotton scrunchies \u2013 hypoallergenic, handcrafted, and perfect for eco\u2011conscious styling. Slow fashion meets hair care.",
+    relatedCategory: "hair-accessories",
+    faqs: [{"question": "Why choose milk\u2011cotton scrunchies over synthetic alternatives?", "answer": "Cocoon\u2019s scrunchies are made from 100% hypoallergenic organic milk cotton, offering breathable softness, zero chemicals, and a biodegradable footprint that synthetic fibers lack."}, {"question": "How do I care for my Cocoon milk\u2011cotton scrunchie?", "answer": "Hand\u2011wash in cold water with a mild detergent, lay flat to dry, and avoid direct sunlight. This preserves the fibers, color, and shape for years of gentle wear."}],
+    content: `<h2>From Farm to Follicle: The Journey of Milk Cotton</h2>
+<p>Every Cocoon scrunchie begins its life on small, family‑run farms in the foothills of the Western Ghats, where dairy cows graze on pesticide‑free pastures. The milk they produce is gently boiled to extract the fine, protein‑rich fibers that become organic milk cotton. This natural material is then spun using traditional hand‑spindles, ensuring each strand retains its inherent softness and breathability.</p>
+
+<h2>Why Milk Cotton?</h2>
+<p><strong>Hypoallergenic</strong> – The fibers are naturally low in lint and free from harsh chemicals, making them ideal for sensitive scalps. <strong>Biodegradable</strong> – Unlike acrylic or polyester, milk cotton returns to the earth without micro‑plastic residue. <strong>Temperature Regulating</strong> – The yarn wicks moisture, keeping hair comfortable in both humid summers and cool winters.</p>
+
+<h2>Artisan Techniques That Define Every Loop</h2>
+<p>Our artisans, many of whom have inherited crochet skills passed down through generations, employ a slow‑stitch method that respects the integrity of the yarn. Each scrunchie is crocheted by hand, allowing for:</p>
+<ul>
+  <li>Precise tension control, which prevents the hair from getting snagged.</li>
+  <li>Unique texture variations that add visual depth – no two scrunchies are identical.</li>
+  <li>Integration of traditional Indian motifs, such as paisley and mandala, woven subtly into the pattern.</li>
+</ul>
+
+<h2>Styling the Sustainable Way</h2>
+<p>Milk‑cotton scrunchies are more than a functional accessory; they are a statement of mindful style. Here are three curated looks:</p>
+<ol>
+  <li><strong>Boho‑Chic Updo</strong> – Gather a low bun and secure it with a pastel‑hued scrunchie. The gentle stretch holds hair without tension, perfect for festivals.</li>
+  <li><strong>Work‑Ready Ponytail</strong> – Choose a neutral earth tone. The scrunchie adds a soft pop while keeping the look polished and professional.</li>
+  <li><strong>Night‑Time Hair Care</strong> – Slip a scrunchie over damp hair before bed. The breathable cotton reduces breakage compared to elastic bands.</li>
+</ol>
+
+<h2>Slow Fashion Meets Modern Demand</h2>
+<p>In a world where fast fashion dominates, Cocoon’s philosophy is rooted in <strong>slow fashion</strong>: creating fewer, higher‑quality pieces that last. By limiting each collection to a small batch, we ensure artisans receive fair wages and that each scrunchie is inspected for durability.</p>
+
+<h2>Behind the Brand: Mehak’s Vision</h2>
+<p>Founder Mehak Agarwal believes that sustainability begins at the fiber level. “When I first felt the silky softness of milk cotton against my own hair, I knew we had to share this experience,” she says. Today, Cocoon’s scrunchies are exported to over 20 countries, yet every piece still carries the imprint of an Indian cottage industry.</p>
+
+<h2>Care Instructions for Longevity</h2>
+<p>To keep your scrunchie looking fresh:</p>
+<ul>
+  <li>Hand‑wash in lukewarm water with a gentle, plant‑based detergent.</li>
+  <li>Do not wring; gently press out excess water.</li>
+  <li>Lay flat on a clean towel to dry, away from direct sunlight.</li>
+  <li>Store in a breathable cotton pouch when not in use.</li>
+</ul>
+
+<h2>Join the Movement</h2>
+<p>Choosing a Cocoon milk‑cotton scrunchie is a small but powerful act of environmental stewardship. It supports ethical labor, reduces plastic waste, and celebrates a textile that has been cherished in Indian households for centuries. Embrace the softness, honor the craft, and let your hair tell a story of sustainability.</p>`
+  },
+  {
     slug: "organic-milk-cotton-bandana-reimagined",
     title: "The Art of the Bandana: Sustainable Style in Milk Cotton",
     subtitle: "Discover how Cocoon\u2019s 100% hypoallergenic organic milk cotton bandanas blend heritage craft with modern slow\u2011fashion flair",
