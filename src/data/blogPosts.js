@@ -1,6 +1,62 @@
 // Curated Editorial & Styling Guides for Cocoon
 export const BLOG_POSTS = [
   {
+    slug: "milk-cotton-mobile-cover-mythos",
+    title: "The Milk\u2011Cotton Mobile Cover Mythos: Crafting Eco\u2011Luxury for Your Phone",
+    subtitle: "Discover how Cocoon\u2019s 100% hypoallergenic organic milk\u2011cotton crochet covers blend slow fashion, protection, and style in one heirloom piece.",
+    date: "2026-12-21",
+    readTime: "5 min read",
+    author: "Mehak Agarwal",
+    authorRole: "Founder and Lead Artisan at Cocoon",
+    image: "/blog/thumbnails/milk-cotton-mobile-cover-mythos.jpg",
+    tags: ["Organic", "Slow Fashion", "Mobile Accessories", "Handmade"],
+    excerpt: "Cocoon\u2019s milk\u2011cotton mobile covers fuse artisanal crochet with skin\u2011friendly fibers, offering a protective, stylish, and sustainable alternative to plastic cases. Learn the story behind each stitch and how to style your phone like a true heirloom.",
+    metaDescription: "Explore Cocoon\u2019s handcrafted organic milk\u2011cotton mobile covers\u2014hypoallergenic, eco\u2011friendly, and fashion\u2011forward. A sustainable luxury for your phone.",
+    relatedCategory: "mobile-covers",
+    faqs: [{"question": "What makes Cocoon\u2019s mobile covers different from regular silicone cases?", "answer": "Cocoon\u2019s covers are crocheted from 100% organic milk cotton, a hypoallergenic fiber grown without pesticides, offering breathability, softness, and a zero\u2011plastic footprint."}, {"question": "How do I care for my milk\u2011cotton mobile cover?", "answer": "Gently hand\u2011wash in lukewarm water with a mild, plant\u2011based detergent, reshape while damp, and lay flat to dry. Avoid harsh chemicals and direct sunlight to preserve color and fiber integrity."}],
+    content: `<h2>From Farm to Phone: The Journey of Milk‑Cotton</h2>
+<p><strong>Organic milk cotton</strong> begins its life as a seed in the fertile soils of South India, nurtured by rain‑fed farms that practice crop rotation and no synthetic inputs. The fibers are harvested, cleaned, and spun into a buttery‑soft yarn that feels like a caress against the skin. This same yarn becomes the heart of Cocoon’s mobile covers, turning a humble agricultural product into a piece of wearable art for your device.</p>
+
+<h2>Why Crochet?</h2>
+<p>Crochet is a centuries‑old technique that allows us to create dense, textured fabrics with minimal waste. Each cover is built stitch by stitch, giving us control over thickness, flexibility, and decorative motifs. The result is a case that <strong>absorbs shocks</strong> while remaining lightweight and breathable—unlike bulkier plastic shells.</p>
+
+<h2>Design Philosophy: Slow Fashion Meets Tech</h2>
+<p>In a world of disposable accessories, Cocoon embraces the slow‑fashion mantra: create less, create better. Our mobile covers are:</p>
+<ul>
+  <li><strong>Hypoallergenic</strong> – perfect for sensitive skin, infants, and anyone prone to irritation.</li>
+  <li><strong>Zero‑Plastic</strong> – each cover replaces a plastic case, reducing oceanic micro‑plastic load.</li>
+  <li><strong>Timeless</strong> – neutral palettes and classic crochet patterns ensure the cover ages gracefully, becoming an heirloom.</li>
+  <li><strong>Customizable</strong> – we offer hand‑dyed yarns and optional embellishments like tiny seed‑bead charms.</li>
+</ul>
+
+<h2>Styling Your Phone Like a Statement Piece</h2>
+<p>Because the cover is an accessory, it deserves to be styled. Pair a pastel‑pink milk‑cotton case with a matching bandana for a coordinated look, or contrast a deep indigo cover with a bright, hand‑woven belt to create a pop‑of‑color effect. The tactile surface also makes for a perfect backdrop for small, interchangeable charms that reflect your mood or season.</p>
+
+<h2>The Craftsmanship Process</h2>
+<p>Every cover follows a three‑stage workflow:</p>
+<ol>
+  <li><strong>Yarn Selection</strong> – We source only GOTS‑certified milk‑cotton yarns, testing each batch for softness and durability.</li>
+  <li><strong>Pattern Drafting</strong> – Our design team drafts patterns that balance protection with aesthetics, often inspired by traditional Indian motifs.</li>
+  <li><strong>Hand‑Crocheting</strong> – Artisans in our Jaipur studio work at a steady pace, completing a single cover in 6‑8 hours. Each stitch is inspected for uniform tension.</li>
+</ol>
+<p>The final product is then trimmed to fit the exact dimensions of popular phone models, ensuring precise button access and camera cut‑outs.</p>
+
+<h2>Longevity & Care</h2>
+<p>Milk‑cotton is naturally resilient, but a little love goes a long way. To keep your cover looking fresh:</p>
+<ul>
+  <li>Hand‑wash with cold water and a gentle, plant‑based soap.</li>
+  <li>Reshape while damp; avoid wringing.</li>
+  <li>Store flat or rolled loosely to prevent creasing.</li>
+</ul>
+<p>With proper care, a Cocoon cover can last years, developing a soft, lived‑in patina that tells the story of every adventure your phone has taken.</p>
+
+<h2>Beyond the Phone: A Symbol of Sustainable Luxury</h2>
+<p>Choosing a milk‑cotton mobile cover is more than a fashion decision; it’s a statement about the kind of world we want to weave. Each cover supports ethical artisans, reduces plastic waste, and celebrates the gentle beauty of organic fibers. When you slide your phone into a Cocoon cover, you’re wrapping technology in the same love and care we give to our handcrafted bags, bandanas, and scrunchies.</p>
+
+<h2>Join the Movement</h2>
+<p>Ready to give your phone a heirloom‑worthy home? Explore our collection at <a href="https://gococoon.store">gococoon.store</a> and become part of a community that values craftsmanship, sustainability, and timeless style.</p>`
+  },
+  {
     slug: "organic-milk-cotton-keychain-chronicles",
     title: "The Tiny Treasure: Crafting Organic Milk\u2011Cotton Keychains that Tell a Story",
     subtitle: "Discover how Cocoon\u2019s hypoallergenic milk\u2011cotton keychains blend slow\u2011fashion ethics with everyday style in a single, hand\u2011crocheted accessory.",
