@@ -1,6 +1,57 @@
 // Curated Editorial & Styling Guides for Cocoon
 export const BLOG_POSTS = [
   {
+    slug: "handcrafted-milk-cotton-belt-tales",
+    title: "The Art of the Milk\u2011Cotton Belt: From Loom to Waist",
+    subtitle: "Discover how Cocoon\u2019s 100% hypoallergenic organic milk cotton belts blend slow\u2011fashion ethics with timeless style",
+    date: "2026-12-22",
+    readTime: "5 min read",
+    author: "Mehak Agarwal",
+    authorRole: "Founder and Lead Artisan at Cocoon",
+    image: "/blog/thumbnails/handcrafted-milk-cotton-belt-tales.jpg",
+    tags: ["Milk Cotton", "Slow Fashion", "Handcrafted Belts", "Eco\u2011Chic Accessories"],
+    excerpt: "Cocoon\u2019s milk\u2011cotton belts are a celebration of sustainable craftsmanship and comfort. Learn the journey from seed to stitch and how to style these heirloom pieces.",
+    metaDescription: "Explore Cocoon\u2019s handcrafted organic milk cotton belts\u2014sustainable, hypoallergenic, and perfect for conscious style lovers.",
+    relatedCategory: "belts",
+    faqs: [{"question": "What makes Cocoon\u2019s milk\u2011cotton belts hypoallergenic?", "answer": "Our belts are woven from 100% organic milk cotton, a fiber naturally free of harsh chemicals and pesticides, ensuring a gentle touch for even the most sensitive skin."}, {"question": "How do I care for my organic milk\u2011cotton belt?", "answer": "Hand\u2011wash in lukewarm water with a mild detergent, lay flat to dry, and store away from direct sunlight to preserve colour and softness."}],
+    content: `<h2>The Seed‑to‑Stitch Story</h2>
+<p>Every Cocoon belt begins in the fertile fields of Gujarat, where local farmers cultivate <strong>organic milk cotton</strong> without synthetic fertilizers. The fibers are harvested, spun, and then hand‑crocheted by our artisan community, preserving a centuries‑old tradition while honoring modern sustainability standards.</p>
+
+<h2>Why Milk Cotton?</h2>
+<p>Milk cotton, also known as <em>cotton‑milk blend</em>, is celebrated for its silky softness, breathability, and natural resistance to allergens. Its unique protein‑rich composition gives it a luxurious drape that feels like a second skin—perfect for a belt that sits close to the body.</p>
+
+<h2>Design Philosophy: Less is More</h2>
+<p>Our belts are deliberately minimalist. Each piece features:</p>
+<ul>
+  <li><strong>Hand‑crocheted edges</strong> that prevent fraying and add a subtle texture.</li>
+  <li>A <strong>reinforced core</strong> of tightly twisted yarn for durability without bulk.</li>
+  <li>Adjustable <strong>organic cotton loops</strong> that replace metal buckles, eliminating nickel triggers for sensitive skin.</li>
+  <li>Eco‑friendly dyes derived from vegetable extracts, ensuring vibrant yet safe colours.</li>
+</ul>
+
+<h2>Styling the Belt Across Seasons</h2>
+<p>Because milk cotton is breathable in summer and retains warmth in winter, Cocoon belts become a year‑round staple. Pair a <em>soft ivory</em> belt with a flowing maxi dress for a breezy daytime look, or cinch a <em>deep indigo</em> belt around a high‑waisted sweater for an elevated, cozy ensemble.</p>
+
+<h2>Behind the Scenes: The Artisan’s Touch</h2>
+<p>Each belt is crafted by a team of women artisans who have inherited crochet techniques passed down through generations. They work at communal looms, allowing them to maintain a consistent tension and stitch density that guarantees both comfort and longevity. By supporting these artisans, Cocoon not only creates beautiful accessories but also empowers rural economies.</p>
+
+<h2>From Wardrobe to Heirloom</h2>
+<p>Our belts are designed to age gracefully. The natural fibers soften with wear, developing a patina that tells a story unique to its owner. This transformation aligns with Cocoon’s belief that fashion should be <strong>timeless, personal, and responsible</strong>.</p>
+
+<h2>How to Choose Your Perfect Belt</h2>
+<p>Consider the following when selecting a milk‑cotton belt:</p>
+<ul>
+  <li><strong>Width</strong>: 2.5 inches for a subtle accent, 3.5 inches for a statement.</li>
+  <li><strong>Colour palette</strong>: Neutral tones for versatility; bold hues for a pop of colour.</li>
+  <li><strong>Length</strong>: Our belts come in adjustable lengths ranging from 24 in to 36 in, ensuring a perfect fit for every waist.</li>
+</ul>
+
+<h2>Join the Slow‑Fashion Movement</h2>
+<p>When you wear a Cocoon milk‑cotton belt, you’re not just accessorising—you’re participating in a regenerative loop that values people, planet, and provenance. Each purchase funds fair wages, organic farming, and the preservation of artisanal heritage.</p>
+
+<p><strong>Embrace the comfort, celebrate the craft, and let your waist tell a story of mindful style.</strong></p>`
+  },
+  {
     slug: "milk-cotton-mobile-cover-mythos",
     title: "The Milk\u2011Cotton Mobile Cover Mythos: Crafting Eco\u2011Luxury for Your Phone",
     subtitle: "Discover how Cocoon\u2019s 100% hypoallergenic organic milk\u2011cotton crochet covers blend slow fashion, protection, and style in one heirloom piece.",
