@@ -1,6 +1,22 @@
 // Curated Editorial & Styling Guides for Cocoon
 export const BLOG_POSTS = [
   {
+    slug: "organic-milk-cotton-belt-heritage",
+    title: "The Art of the Organic Milk\u2011Cotton Belt: Heritage Meets Modern Style",
+    subtitle: "Discover how Cocoon\u2019s 100% hypoallergenic milk cotton belts blend slow\u2011fashion ethics with timeless Indian craftsmanship.",
+    date: "2026-12-30",
+    readTime: "5 min read",
+    author: "Mehak Agarwal",
+    authorRole: "Founder and Lead Artisan at Cocoon",
+    image: "/blog/thumbnails/organic-milk-cotton-belt-heritage.jpg",
+    tags: ["Milk Cotton", "Handcrafted Belts", "Slow Fashion", "Sustainable Accessories"],
+    excerpt: "Cocoon\u2019s milk\u2011cotton belts are a celebration of comfort, sustainability, and Indian artistry. Learn how these heirloom pieces can elevate any wardrobe while honoring the planet.",
+    metaDescription: "Explore Cocoon\u2019s organic milk cotton belts\u2014hand\u2011crafted, hypoallergenic, and perfect for slow\u2011fashion lovers seeking timeless style.",
+    relatedCategory: "belts",
+    faqs: [{"question": "What makes Cocoon\u2019s milk\u2011cotton belts hypoallergenic?", "answer": "Our belts are woven from 100% organic milk cotton, a fiber naturally free from harsh chemicals and irritants, making each piece safe for sensitive skin."}, {"question": "How are the belts crafted and can I customize them?", "answer": "Each belt is hand\u2011crocheted by skilled artisans in India using traditional techniques; we offer custom widths, lengths, and colour palettes upon request."}],
+    content: `<h2>From Farm to Fiber: The Birth of Milk Cotton</h2><p>Milk cotton begins its journey in the gentle fields of Karnataka, where dairy farms collect the protein‑rich whey that would otherwise be waste. This whey is transformed into a soft, breathable yarn through a patented, eco‑friendly process. The result is a fabric that is not only <strong>hypoallergenic</strong> but also biodegradable, aligning perfectly with Cocoon’s slow‑fashion philosophy.</p><h2>The Handcrafted Journey</h2><p>Every Cocoon belt starts as a skein of this organic yarn, handed to our master crocheters in the small villages of Rajasthan. Using centuries‑old crochet hooks, they create a tightly woven, resilient strip that can hold up to daily wear while maintaining a buttery softness against the skin. The artisans incorporate traditional motifs—such as the lotus and the peacock feather—into the weave, turning each belt into a wearable story.</p><h2>Design Elements That Define the Belt</h2><ul><li><strong>Width &amp; Length:</strong> Available in 2.5 cm, 4 cm, and 5 cm widths, with lengths ranging from 80 cm to 120 cm to suit every waist size.</li><li><strong>Colour Palette:</strong> Earthy ochres, muted sage, deep indigo, and seasonal limited‑edition hues sourced from natural vegetable dyes.</li><li><strong>Fastening:</strong> Hand‑stitched wooden toggle or a sleek metal clasp—both designed to complement the organic aesthetic.</li></ul><h2>Styling the Milk‑Cotton Belt</h2><p>Because the material drapes gently, Cocoon belts add a subtle elegance to both casual and formal looks. Pair a 2.5 cm belt with a high‑waisted linen dress for a breezy summer vibe, or cinch a 5 cm belt around a structured blazer to define the silhouette in a boardroom setting. The neutral tones make them versatile accessories that can transition from day to night without missing a beat.</p><h2>Care Instructions for Longevity</h2><p>To preserve the integrity of the milk cotton, hand‑wash in cold water with a mild, plant‑based detergent. Avoid wringing; instead, press gently between towels. Air‑dry flat away from direct sunlight. With proper care, a Cocoon belt can become an heirloom piece passed down through generations.</p><h2>Why Choose Cocoon’s Milk‑Cotton Belts?</h2><p>Choosing a Cocoon belt means supporting a circular economy. Every purchase funds fair wages for artisans, reduces textile waste, and promotes the use of renewable resources. It’s a small accessory with a big impact—one that lets you wear your values proudly.</p>`
+  },
+  {
     slug: "milk-cotton-bag-journey",
     title: "The Milk\u2011Cotton Bag Journey: From Farm to Fashion\u2011Forward Wardrobe",
     subtitle: "Discover how Cocoon\u2019s 100% hypoallergenic organic milk cotton bags redefine slow fashion and elevate everyday styling.",
